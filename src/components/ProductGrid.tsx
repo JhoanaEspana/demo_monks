@@ -2,17 +2,20 @@
 
 import { products } from '@/lib/data/products';
 import { ProductCard } from './ProductCard';
+import { Container } from '@/components/shared/Container';
+import { Section } from '@/components/shared/Section';
+import { t } from '@/lib/i18n';
 
 export function ProductGrid() {
   return (
-    <section className="py-16" aria-labelledby="products-heading">
-      <div className="container mx-auto px-4">
+    <Section spacing="lg" ariaLabelledBy="products-heading">
+      <Container>
         <div className="flex items-center justify-between mb-10">
           <div>
             <h2 id="products-heading" className="text-4xl mb-2">
-              Featured Products
+              {t('product.featuredProducts')}
             </h2>
-            <p className="text-gray-600">Discover our handpicked selection</p>
+            <p className="text-gray-600">{t('product.handpickedSelection')}</p>
           </div>
         </div>
         <ul className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" role="list">
@@ -22,7 +25,7 @@ export function ProductGrid() {
             </li>
           ))}
         </ul>
-      </div>
-    </section>
+      </Container>
+    </Section>
   );
 }
