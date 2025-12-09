@@ -8,9 +8,6 @@ import { useCartStore } from '@/store/useCartStore'
 import { useFavoritesStore } from '@/store/useFavoritesStore'
 import type { Product } from '@/lib/schemas/product.schema'
 import { useIsMounted } from '@/hooks/useIsMounted'
-import { IconButton } from '@/components/shared/IconButton'
-import { StarRating } from '@/components/shared/StarRating'
-import { t } from '@/lib/i18n'
 
 interface ProductCardProps extends Product {
     index?: number
@@ -23,15 +20,12 @@ export function ProductCard({
     image,
     category,
     rating,
-    stock,
-    inStock,
     index = 0,
 }: ProductCardProps) {
     const addItem = useCartStore((state) => state.addItem)
     const toggleFavorite = useFavoritesStore((state) => state.toggleFavorite)
     const isFavorite = useFavoritesStore((state) => state.isFavorite(id))
     const isMounted = useIsMounted()
-
     const product: Product = {
         id,
         title,
@@ -39,8 +33,8 @@ export function ProductCard({
         image,
         category,
         rating,
-        inStock,
-        stock,
+        inStock: true,
+        stock: 0,
     }
 
     const handleAddToCart = (e: React.MouseEvent) => {
@@ -62,7 +56,7 @@ export function ProductCard({
             <Link
                 href={`/products/${id}`}
                 className='block cursor-pointer focus-visible-ring rounded-lg'
-                aria-label={`Ver detalles de ${title}`}>
+                aria-label={`View details for ${title}`}>
                 <div className='relative overflow-hidden rounded-lg mb-4 bg-gray-100 aspect-square'>
                     <Image
                         src={image}
@@ -72,27 +66,33 @@ export function ProductCard({
                         sizes='(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw'
                     />
                     <div className='absolute top-4 right-4 flex flex-col gap-2 opacity-0 group-hover:opacity-100 transition-opacity'>
-                        <IconButton
-                            icon={Heart}
-                            variant="default"
+                        <button
                             onClick={handleToggleFavorite}
-                            ariaLabel={
+                            className='bg-white p-2 rounded-full shadow-lg hover:bg-gray-100 transition-colors focus-visible-ring'
+                            aria-label={
                                 isMounted && isFavorite
-                                    ? `Eliminar ${title} de favoritos`
-                                    : `Añadir ${title} a favoritos`
+                                    ? `Remove ${title} from favorites`
+                                    : `Add ${title} to favorites`
                             }
-                            isPressed={isMounted ? isFavorite : false}
-                            className={`shadow-lg ${
-                                isMounted && isFavorite ? '[&_svg]:fill-red-500 [&_svg]:text-red-500' : ''
-                            }`}
-                        />
-                        <IconButton
-                            icon={ShoppingCart}
-                            variant="default"
+                            aria-pressed={isMounted ? isFavorite : false}>
+                            <Heart
+                                className={`w-5 h-5 ${
+                                    isMounted && isFavorite
+                                        ? 'fill-red-500 text-red-500'
+                                        : ''
+                                }`}
+                                aria-hidden='true'
+                            />
+                        </button>
+                        <button
                             onClick={handleAddToCart}
-                            ariaLabel={`Añadir ${title} al carrito`}
-                            className="shadow-lg"
-                        />
+                            className='bg-white p-2 rounded-full shadow-lg hover:bg-gray-100 transition-colors focus-visible-ring'
+                            aria-label={`Add ${title} to cart`}>
+                            <ShoppingCart
+                                className='w-5 h-5'
+                                aria-hidden='true'
+                            />
+                        </button>
                     </div>
                     <div className='absolute top-4 left-4'>
                         <span className='bg-black text-white px-3 py-1 rounded-full text-sm'>
@@ -102,7 +102,32 @@ export function ProductCard({
                 </div>
                 <div className='space-y-2'>
                     <h3 className='text-lg font-medium'>{title}</h3>
-                    <StarRating rating={rating} />
+                    <div
+                        className='flex items-center gap-2'
+                        role='img'
+                        aria-label={`Rating: ${rating} out of 5 stars`}>
+                        <div className='flex items-center' aria-hidden='true'>
+                            {[...Array(5)].map((_, i) => (
+                                <span
+                                    key={i}
+                                    className={
+                                        i < rating
+                                            ? 'text-yellow-400'
+                                            : 'text-gray-300'
+                                    }>
+                                    ★
+                                </span>
+                            ))}
+                        </div>
+                        <span className='text-sm text-gray-500 sr-only'>
+                            Rating: {rating} out of 5
+                        </span>
+                        <span
+                            className='text-sm text-gray-500'
+                            aria-hidden='true'>
+                            ({rating}.0)
+                        </span>
+                    </div>
                     <p className='text-xl font-semibold'>${price}</p>
                 </div>
             </Link>
