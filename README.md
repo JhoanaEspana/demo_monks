@@ -1,20 +1,20 @@
 # StyleHub - Next.js E-commerce
 
-Una aplicación de e-commerce moderna construida con Next.js 15, TypeScript, Tailwind CSS, Zustand, y las mejores prácticas de desarrollo.
+Una aplicación de e-commerce moderna diseñada en figma y construida con Next.js 15, TypeScript, Tailwind CSS, Zustand, y las mejores prácticas de desarrollo.
 
 ## 🚀 Características
 
-- ✅ **Next.js 15** con App Router y Server-Side Rendering
-- ✅ **TypeScript** para type safety
-- ✅ **Tailwind CSS** para estilos modernos
-- ✅ **Zustand** para gestión de estado
-- ✅ **Framer Motion** para animaciones fluidas
-- ✅ **Validación de datos** con Zod schemas
-- ✅ **Accesibilidad WCAG 2.1 AA** completa
-- ✅ **SEO optimizado** con metadata dinámica
-- ✅ **Storybook** para documentación de componentes
-- ✅ **Jest & React Testing Library** para tests unitarios
-- ✅ **Responsive design** para todos los dispositivos
+-   ✅ **Next.js 15** con App Router y Server-Side Rendering
+-   ✅ **TypeScript** para type safety
+-   ✅ **Tailwind CSS** para estilos modernos
+-   ✅ **Zustand** para gestión de estado
+-   ✅ **Framer Motion** para animaciones fluidas
+-   ✅ **Validación de datos** con Zod schemas
+-   ✅ **Accesibilidad WCAG 2.1 AA** completa
+-   ✅ **SEO optimizado** con metadata dinámica
+-   ✅ **Storybook** para documentación de componentes
+-   ✅ **Jest & React Testing Library** para tests unitarios
+-   ✅ **Responsive design** para todos los dispositivos
 
 ## 📦 Instalación
 
@@ -84,8 +84,8 @@ src/
 
 Los productos están almacenados en archivos JSON estructurados:
 
-- `src/data/products.json` - Lista de productos
-- `src/data/products-detail.json` - Detalles completos de productos
+-   `src/data/products.json` - Lista de productos
+-   `src/data/products-detail.json` - Detalles completos de productos
 
 Todos los datos son validados usando Zod schemas en `src/lib/schemas/product.schema.ts`.
 
@@ -93,28 +93,28 @@ Todos los datos son validados usando Zod schemas en `src/lib/schemas/product.sch
 
 El proyecto cumple con los estándares WCAG 2.1 AA:
 
-- Navegación por teclado completa
-- Etiquetas ARIA apropiadas
-- Contraste de colores adecuado
-- Focus visible en todos los elementos interactivos
-- Estructura semántica HTML5
+-   Navegación por teclado completa
+-   Etiquetas ARIA apropiadas
+-   Contraste de colores adecuado
+-   Focus visible en todos los elementos interactivos
+-   Estructura semántica HTML5
 
 ## 🔍 SEO
 
-- Metadata dinámica por página
-- Open Graph tags
-- Twitter Card tags
-- Sitemap y robots.txt (configurables)
-- URLs semánticas
+-   Metadata dinámica por página
+-   Open Graph tags
+-   Twitter Card tags
+-   Sitemap y robots.txt (configurables)
+-   URLs semánticas
 
 ## 🎨 Animaciones
 
 Las animaciones están implementadas con Framer Motion:
 
-- Transiciones suaves en componentes
-- Animaciones de entrada/salida
-- Hover effects mejorados
-- Loading states animados
+-   Transiciones suaves en componentes
+-   Animaciones de entrada/salida
+-   Hover effects mejorados
+-   Loading states animados
 
 ## 📝 Licencia
 

@@ -45,7 +45,17 @@ export const useFavoritesStore = create<FavoritesStore>()(
     }),
     {
       name: 'favorites-storage',
-      storage: createJSONStorage(() => typeof window !== 'undefined' ? localStorage : undefined),
+      storage: createJSONStorage(() => {
+        if (typeof window !== 'undefined') {
+          return localStorage;
+        }
+        // Mock storage para SSR
+        return {
+          getItem: () => null,
+          setItem: () => {},
+          removeItem: () => {},
+        };
+      }),
     }
   )
 );
