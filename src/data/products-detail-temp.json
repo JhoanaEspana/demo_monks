@@ -1,0 +1,43 @@
+{
+  "1": {
+    "id": 1,
+    "title": "Auriculares Inalámbricos Premium",
+    "price": 299,
+    "image": "https://images.unsplash.com/photo-1759459981078-35c1befc695b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBwcm9kdWN0c3xlbnwxfHx8fDE3NjUzMDE4NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+    "images": [
+      "https://images.unsplash.com/photo-1759459981078-35c1befc695b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBwcm9kdWN0c3xlbnwxfHx8fDE3NjUzMDE4NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+      "https://images.unsplash.com/photo-1619041080058-ee685d727c65?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwcm9kdWN0JTIwZGV0YWlsfGVufDF8fHx8MTc2NTMwMjI0MHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+      "https://images.unsplash.com/photo-1759459981078-35c1befc695b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBwcm9kdWN0c3xlbnwxfHx8fDE3NjUzMDE4NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+      "https://images.unsplash.com/photo-1759459981078-35c1befc695b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBwcm9kdWN0c3xlbnwxfHx8fDE3NjUzMDE4NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+    ],
+    "category": "Tecnología",
+    "rating": 5,
+    "reviews": 234,
+    "description": "Experimenta calidad premium con nuestros Auriculares Inalámbricos Premium. Elaborados con atención al detalle y diseñados para quienes aprecian la excelencia. Perfectos para uso diario u ocasiones especiales, estos auriculares combinan estilo, comodidad y durabilidad. Fabricados con materiales de alta calidad que garantizan un rendimiento duradero.",
+    "specifications": {
+      "material": "Calidad Premium",
+      "weight": "350g",
+      "dimensions": "Estándar",
+      "care": "Seguir instrucciones de la etiqueta",
+      "origin": "Importado",
+      "battery": "30 horas",
+      "connectivity": "Bluetooth 5.0"
+    },
+    "shipping": {
+      "freeShippingThreshold": 100,
+      "standardDelivery": "3-5 días hábiles",
+      "expressDelivery": "1-2 días hábiles",
+      "returnPolicy": "Política de devolución de 30 días. Los artículos deben estar sin usar y en su embalaje original."
+    },
+    "inStock": true,
+    "stock": 45,
+    "sizes": [
+      "Talla Única"
+    ],
+    "colors": [
+      "Negro",
+      "Blanco",
+      "Gris"
+    ]
+  }
+}
