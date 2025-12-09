@@ -5,9 +5,9 @@ import { Footer } from '@/components/Footer'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-    title: 'Home',
+    title: 'Inicio',
     description:
-        'Discover our curated collection of premium products. From fashion to tech, find everything you need to express yourself.',
+        'Descubre nuestra colección curada de productos premium. Desde moda hasta tecnología, encuentra todo lo que necesitas para expresarte.',
 }
 
 export default function HomePage() {

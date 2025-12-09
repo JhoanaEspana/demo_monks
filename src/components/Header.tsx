@@ -16,12 +16,12 @@ export function Header() {
                 <nav
                     className='flex items-center justify-between'
                     role='navigation'
-                    aria-label='Main navigation'>
+                    aria-label='Navegación principal'>
                     <div className='flex items-center gap-8'>
                         <Link
                             href='/'
                             className='text-2xl font-bold focus-visible-ring rounded'
-                            aria-label='StyleHub Home'>
+                            aria-label='StyleHub Inicio'>
                             StyleHub
                         </Link>
                         <ul className='hidden md:flex gap-6' role='menubar'>
@@ -30,7 +30,7 @@ export function Header() {
                                     href='/products'
                                     className='hover:opacity-70 transition-opacity focus-visible-ring rounded'
                                     role='menuitem'>
-                                    Shop
+                                    Tienda
                                 </Link>
                             </li>
                             <li role='none'>
@@ -38,7 +38,7 @@ export function Header() {
                                     href='/products'
                                     className='hover:opacity-70 transition-opacity focus-visible-ring rounded'
                                     role='menuitem'>
-                                    New Arrivals
+                                    Novedades
                                 </Link>
                             </li>
                             <li role='none'>
@@ -46,7 +46,7 @@ export function Header() {
                                     href='/products'
                                     className='hover:opacity-70 transition-opacity focus-visible-ring rounded'
                                     role='menuitem'>
-                                    Collections
+                                    Colecciones
                                 </Link>
                             </li>
                             <li role='none'>
@@ -54,7 +54,7 @@ export function Header() {
                                     href='/about'
                                     className='hover:opacity-70 transition-opacity focus-visible-ring rounded'
                                     role='menuitem'>
-                                    About
+                                    Acerca de
                                 </Link>
                             </li>
                         </ul>
@@ -62,7 +62,7 @@ export function Header() {
                     <div className='flex items-center gap-4'>
                         <button
                             className='p-2 hover:bg-gray-100 rounded-full transition-colors focus-visible-ring'
-                            aria-label='Search'>
+                            aria-label='Buscar'>
                             <Search className='w-5 h-5' aria-hidden='true' />
                         </button>
                         <Link
@@ -70,8 +70,8 @@ export function Header() {
                             className='p-2 hover:bg-gray-100 rounded-full transition-colors relative focus-visible-ring'
                             aria-label={
                                 isMounted
-                                    ? `Shopping cart with ${totalItems} items`
-                                    : 'Shopping cart'
+                                    ? `Carrito de compras con ${totalItems} ${totalItems === 1 ? 'artículo' : 'artículos'}`
+                                    : 'Carrito de compras'
                             }>
                             <ShoppingCart
                                 className='w-5 h-5'
@@ -82,14 +82,14 @@ export function Header() {
                                     initial={{ scale: 0 }}
                                     animate={{ scale: 1 }}
                                     className='absolute top-0 right-0 bg-black text-white text-xs rounded-full w-5 h-5 flex items-center justify-center'
-                                    aria-label={`${totalItems} items in cart`}>
+                                    aria-label={`${totalItems} ${totalItems === 1 ? 'artículo' : 'artículos'} en el carrito`}>
                                     {totalItems}
                                 </motion.span>
                             )}
                         </Link>
                         <button
                             className='p-2 md:hidden hover:bg-gray-100 rounded-full transition-colors focus-visible-ring'
-                            aria-label='Menu'
+                            aria-label='Menú'
                             aria-expanded='false'>
                             <Menu className='w-5 h-5' aria-hidden='true' />
                         </button>

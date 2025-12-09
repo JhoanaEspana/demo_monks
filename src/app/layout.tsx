@@ -6,27 +6,27 @@ const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
   title: {
-    default: 'StyleHub - Premium Products & Exceptional Style',
+    default: 'StyleHub - Productos Premium y Estilo Excepcional',
     template: '%s | StyleHub',
   },
   description:
-    'Discover our curated collection of premium products. From fashion to tech, find everything you need to express yourself.',
-  keywords: ['fashion', 'tech', 'premium products', 'style', 'shopping'],
+    'Descubre nuestra colección curada de productos premium. Desde moda hasta tecnología, encuentra todo lo que necesitas para expresarte.',
+  keywords: ['moda', 'tecnología', 'productos premium', 'estilo', 'compras'],
   authors: [{ name: 'StyleHub' }],
   openGraph: {
     type: 'website',
-    locale: 'en_US',
+    locale: 'es_ES',
     url: 'https://stylehub.com',
     siteName: 'StyleHub',
-    title: 'StyleHub - Premium Products & Exceptional Style',
+    title: 'StyleHub - Productos Premium y Estilo Excepcional',
     description:
-      'Discover our curated collection of premium products. From fashion to tech, find everything you need to express yourself.',
+      'Descubre nuestra colección curada de productos premium. Desde moda hasta tecnología, encuentra todo lo que necesitas para expresarte.',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'StyleHub - Premium Products & Exceptional Style',
+    title: 'StyleHub - Productos Premium y Estilo Excepcional',
     description:
-      'Discover our curated collection of premium products. From fashion to tech, find everything you need to express yourself.',
+      'Descubre nuestra colección curada de productos premium. Desde moda hasta tecnología, encuentra todo lo que necesitas para expresarte.',
   },
   robots: {
     index: true,

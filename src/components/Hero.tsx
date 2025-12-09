@@ -19,7 +19,7 @@ export function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
           >
-            Discover Your Style
+            Descubre Tu Estilo
           </motion.h2>
           <motion.p
             className="text-xl text-gray-600 mb-8"
@@ -27,8 +27,8 @@ export function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
           >
-            Explore our curated collection of premium products. From fashion to
-            tech, find everything you need to express yourself.
+            Explora nuestra colección curada de productos premium. Desde moda hasta
+            tecnología, encuentra todo lo que necesitas para expresarte.
           </motion.p>
           <motion.div
             className="flex gap-4 justify-center"
@@ -40,14 +40,14 @@ export function Hero() {
               href="/products"
               className="bg-black text-white px-8 py-3 rounded-full hover:bg-gray-800 transition-colors flex items-center gap-2 focus-visible-ring"
             >
-              Shop Now
+              Comprar Ahora
               <ArrowRight className="w-5 h-5" aria-hidden="true" />
             </Link>
             <Link
               href="/products"
               className="border border-black px-8 py-3 rounded-full hover:bg-gray-100 transition-colors focus-visible-ring"
             >
-              View Collections
+              Ver Colecciones
             </Link>
           </motion.div>
         </div>

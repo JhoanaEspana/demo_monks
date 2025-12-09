@@ -25,7 +25,7 @@ export function Rating({
         <div
             className={`flex items-center gap-2 ${className}`}
             role='img'
-            aria-label={`Rating: ${rating} out of 5 stars`}>
+            aria-label={`Calificación: ${rating} de 5 estrellas`}>
             <div className='flex items-center' aria-hidden='true'>
                 {[...Array(5)].map((_, i) => (
                     <Star
@@ -39,7 +39,7 @@ export function Rating({
                 ))}
             </div>
             <span className='text-gray-600'>
-                {rating}.0 ({reviews} reviews)
+                {rating}.0 ({reviews} {reviews === 1 ? 'reseña' : 'reseñas'})
             </span>
         </div>
     )

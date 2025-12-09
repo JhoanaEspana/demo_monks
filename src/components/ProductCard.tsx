@@ -56,7 +56,7 @@ export function ProductCard({
             <Link
                 href={`/products/${id}`}
                 className='block cursor-pointer focus-visible-ring rounded-lg'
-                aria-label={`View details for ${title}`}>
+                aria-label={`Ver detalles de ${title}`}>
                 <div className='relative overflow-hidden rounded-lg mb-4 bg-gray-100 aspect-square'>
                     <Image
                         src={image}
@@ -71,8 +71,8 @@ export function ProductCard({
                             className='bg-white p-2 rounded-full shadow-lg hover:bg-gray-100 transition-colors focus-visible-ring'
                             aria-label={
                                 isMounted && isFavorite
-                                    ? `Remove ${title} from favorites`
-                                    : `Add ${title} to favorites`
+                                    ? `Eliminar ${title} de favoritos`
+                                    : `Añadir ${title} a favoritos`
                             }
                             aria-pressed={isMounted ? isFavorite : false}>
                             <Heart
@@ -87,7 +87,7 @@ export function ProductCard({
                         <button
                             onClick={handleAddToCart}
                             className='bg-white p-2 rounded-full shadow-lg hover:bg-gray-100 transition-colors focus-visible-ring'
-                            aria-label={`Add ${title} to cart`}>
+                            aria-label={`Añadir ${title} al carrito`}>
                             <ShoppingCart
                                 className='w-5 h-5'
                                 aria-hidden='true'
@@ -105,7 +105,7 @@ export function ProductCard({
                     <div
                         className='flex items-center gap-2'
                         role='img'
-                        aria-label={`Rating: ${rating} out of 5 stars`}>
+                        aria-label={`Calificación: ${rating} de 5 estrellas`}>
                         <div className='flex items-center' aria-hidden='true'>
                             {[...Array(5)].map((_, i) => (
                                 <span
@@ -120,7 +120,7 @@ export function ProductCard({
                             ))}
                         </div>
                         <span className='text-sm text-gray-500 sr-only'>
-                            Rating: {rating} out of 5
+                            Calificación: {rating} de 5
                         </span>
                         <span
                             className='text-sm text-gray-500'

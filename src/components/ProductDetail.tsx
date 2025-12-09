@@ -89,7 +89,7 @@ export function ProductDetail({ product }: ProductDetailProps) {
                     href='/products'
                     className='inline-flex items-center gap-2 mb-8 text-gray-600 hover:text-black transition-colors focus-visible-ring rounded'>
                     <ChevronLeft className='w-5 h-5' aria-hidden='true' />
-                    <span>Back to Products</span>
+                    <span>Volver a Productos</span>
                 </Link>
 
                 <div className='grid md:grid-cols-2 gap-8 max-w-6xl mx-auto'>
@@ -98,7 +98,7 @@ export function ProductDetail({ product }: ProductDetailProps) {
                         <div className='mb-4 bg-gray-100 rounded-lg overflow-hidden aspect-square relative'>
                             <Image
                                 src={product.images[selectedImage]}
-                                alt={`${product.title} - View ${
+                                alt={`${product.title} - Vista ${
                                     selectedImage + 1
                                 }`}
                                 fill
@@ -120,14 +120,14 @@ export function ProductDetail({ product }: ProductDetailProps) {
                                             ? 'border-black'
                                             : 'border-transparent'
                                     }`}
-                                    aria-label={`View product image ${
+                                    aria-label={`Ver imagen del producto ${
                                         index + 1
                                     }`}
                                     aria-pressed={selectedImage === index}
                                     role='listitem'>
                                     <Image
                                         src={img}
-                                        alt={`${product.title} thumbnail ${
+                                        alt={`${product.title} miniatura ${
                                             index + 1
                                         }`}
                                         fill
@@ -171,7 +171,7 @@ export function ProductDetail({ product }: ProductDetailProps) {
                                 <div
                                     className='flex gap-3'
                                     role='radiogroup'
-                                    aria-label='Color selection'>
+                                    aria-label='Selección de color'>
                                     {product.colors.map((color) => (
                                         <button
                                             key={color}
@@ -187,7 +187,7 @@ export function ProductDetail({ product }: ProductDetailProps) {
                                                 backgroundColor:
                                                     colorMap[color] || color,
                                             }}
-                                            aria-label={`Select color ${color}`}
+                                            aria-label={`Seleccionar color ${color}`}
                                             aria-pressed={
                                                 selectedColor === color
                                             }
@@ -205,7 +205,7 @@ export function ProductDetail({ product }: ProductDetailProps) {
                         {product.sizes.length > 0 && (
                             <div className='mb-6'>
                                 <label className='block mb-3'>
-                                    Size:{' '}
+                                    Talla:{' '}
                                     <span className='font-medium'>
                                         {selectedSize}
                                     </span>
@@ -213,7 +213,7 @@ export function ProductDetail({ product }: ProductDetailProps) {
                                 <div
                                     className='flex gap-3 flex-wrap'
                                     role='radiogroup'
-                                    aria-label='Size selection'>
+                                    aria-label='Selección de talla'>
                                     {product.sizes.map((size) => (
                                         <button
                                             key={size}
@@ -225,7 +225,7 @@ export function ProductDetail({ product }: ProductDetailProps) {
                                                     ? 'border-black bg-black text-white'
                                                     : 'border-gray-300 hover:border-gray-400'
                                             }`}
-                                            aria-label={`Select size ${size}`}
+                                            aria-label={`Seleccionar talla ${size}`}
                                             aria-pressed={selectedSize === size}
                                             role='radio'>
                                             {size}
@@ -237,7 +237,7 @@ export function ProductDetail({ product }: ProductDetailProps) {
 
                         {/* Quantity */}
                         <div className='mb-6'>
-                            <label className='block mb-3'>Quantity</label>
+                            <label className='block mb-3'>Cantidad</label>
                             <div className='flex items-center gap-4'>
                                 <div className='flex items-center border rounded-lg'>
                                     <button
@@ -245,7 +245,7 @@ export function ProductDetail({ product }: ProductDetailProps) {
                                             handleQuantityChange('decrease')
                                         }
                                         className='p-3 hover:bg-gray-100 transition-colors focus-visible-ring'
-                                        aria-label='Decrease quantity'
+                                        aria-label='Disminuir cantidad'
                                         disabled={quantity <= 1}>
                                         <Minus
                                             className='w-4 h-4'
@@ -263,7 +263,7 @@ export function ProductDetail({ product }: ProductDetailProps) {
                                             handleQuantityChange('increase')
                                         }
                                         className='p-3 hover:bg-gray-100 transition-colors focus-visible-ring'
-                                        aria-label='Increase quantity'>
+                                        aria-label='Aumentar cantidad'>
                                         <Plus
                                             className='w-4 h-4'
                                             aria-hidden='true'
@@ -271,7 +271,7 @@ export function ProductDetail({ product }: ProductDetailProps) {
                                     </button>
                                 </div>
                                 <span className='text-gray-600'>
-                                    Available: {product.stock} items
+                                    Disponible: {product.stock} {product.stock === 1 ? 'unidad' : 'unidades'}
                                 </span>
                             </div>
                         </div>
@@ -281,12 +281,12 @@ export function ProductDetail({ product }: ProductDetailProps) {
                             <button
                                 onClick={handleAddToCart}
                                 className='flex-1 bg-black text-white py-4 rounded-lg hover:bg-gray-800 transition-colors flex items-center justify-center gap-2 focus-visible-ring'
-                                aria-label={`Add ${quantity} ${product.title} to cart`}>
+                                aria-label={`Añadir ${quantity} ${product.title} al carrito`}>
                                 <ShoppingCart
                                     className='w-5 h-5'
                                     aria-hidden='true'
                                 />
-                                Add to Cart
+                                Añadir al Carrito
                             </button>
                             <button
                                 onClick={() =>
@@ -304,8 +304,8 @@ export function ProductDetail({ product }: ProductDetailProps) {
                                 className='border border-black p-4 rounded-lg hover:bg-gray-100 transition-colors focus-visible-ring'
                                 aria-label={
                                     isMounted && isFavorite
-                                        ? `Remove ${product.title} from favorites`
-                                        : `Add ${product.title} to favorites`
+                                        ? `Eliminar ${product.title} de favoritos`
+                                        : `Añadir ${product.title} a favoritos`
                                 }
                                 aria-pressed={isMounted ? isFavorite : false}>
                                 <Heart
@@ -319,7 +319,7 @@ export function ProductDetail({ product }: ProductDetailProps) {
                             </button>
                             <button
                                 className='border border-black p-4 rounded-lg hover:bg-gray-100 transition-colors focus-visible-ring'
-                                aria-label='Share product'>
+                                aria-label='Compartir producto'>
                                 <Share2
                                     className='w-5 h-5'
                                     aria-hidden='true'
@@ -332,7 +332,7 @@ export function ProductDetail({ product }: ProductDetailProps) {
                             <div
                                 className='flex gap-4 border-b mb-4'
                                 role='tablist'
-                                aria-label='Product information tabs'>
+                                aria-label='Pestañas de información del producto'>
                                 <button
                                     onClick={() => setActiveTab('description')}
                                     className={`pb-2 px-1 transition-colors focus-visible-ring ${
@@ -344,7 +344,7 @@ export function ProductDetail({ product }: ProductDetailProps) {
                                     aria-selected={activeTab === 'description'}
                                     aria-controls='description-panel'
                                     id='description-tab'>
-                                    Description
+                                    Descripción
                                 </button>
                                 <button
                                     onClick={() =>
@@ -361,7 +361,7 @@ export function ProductDetail({ product }: ProductDetailProps) {
                                     }
                                     aria-controls='specifications-panel'
                                     id='specifications-tab'>
-                                    Specifications
+                                    Especificaciones
                                 </button>
                                 <button
                                     onClick={() => setActiveTab('shipping')}
@@ -374,7 +374,7 @@ export function ProductDetail({ product }: ProductDetailProps) {
                                     aria-selected={activeTab === 'shipping'}
                                     aria-controls='shipping-panel'
                                     id='shipping-tab'>
-                                    Shipping
+                                    Envío
                                 </button>
                             </div>
                             <div className='text-gray-600'>
@@ -405,18 +405,30 @@ export function ProductDetail({ product }: ProductDetailProps) {
                                             <ul className='space-y-2'>
                                                 {Object.entries(
                                                     product.specifications
-                                                ).map(([key, value]) => (
-                                                    <li
-                                                        key={key}
-                                                        className='flex justify-between'>
-                                                        <span className='capitalize'>
-                                                            {key}:
-                                                        </span>
-                                                        <span className='text-black font-medium'>
-                                                            {value}
-                                                        </span>
-                                                    </li>
-                                                ))}
+                                                ).map(([key, value]) => {
+                                                    const labelMap: Record<string, string> = {
+                                                        material: 'Material',
+                                                        weight: 'Peso',
+                                                        dimensions: 'Dimensiones',
+                                                        care: 'Cuidado',
+                                                        origin: 'Origen',
+                                                        battery: 'Batería',
+                                                        connectivity: 'Conectividad',
+                                                        movement: 'Movimiento',
+                                                    }
+                                                    return (
+                                                        <li
+                                                            key={key}
+                                                            className='flex justify-between'>
+                                                            <span>
+                                                                {labelMap[key.toLowerCase()] || key}:
+                                                            </span>
+                                                            <span className='text-black font-medium'>
+                                                                {value}
+                                                            </span>
+                                                        </li>
+                                                    )
+                                                })}
                                             </ul>
                                         </motion.div>
                                     )}
@@ -430,12 +442,12 @@ export function ProductDetail({ product }: ProductDetailProps) {
                                             id='shipping-panel'
                                             aria-labelledby='shipping-tab'>
                                             <p className='mb-4'>
-                                                Free shipping on orders over $
+                                                Envío gratis en pedidos superiores a $
                                                 {
                                                     product.shipping
                                                         .freeShippingThreshold
                                                 }
-                                                . Standard delivery takes{' '}
+                                                . La entrega estándar tarda{' '}
                                                 {
                                                     product.shipping
                                                         .standardDelivery
@@ -443,8 +455,7 @@ export function ProductDetail({ product }: ProductDetailProps) {
                                                 .
                                             </p>
                                             <p className='mb-4'>
-                                                Express shipping available for
-                                                an additional fee. Delivery in{' '}
+                                                Envío exprés disponible por un cargo adicional. Entrega en{' '}
                                                 {
                                                     product.shipping
                                                         .expressDelivery

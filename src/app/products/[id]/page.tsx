@@ -21,7 +21,7 @@ export async function generateMetadata({
 
     if (!product) {
         return {
-            title: 'Product Not Found',
+            title: 'Producto No Encontrado',
         }
     }
 
