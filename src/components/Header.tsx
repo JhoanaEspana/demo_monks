@@ -5,9 +5,6 @@ import { ShoppingCart, Search, Menu } from 'lucide-react'
 import { useCartStore } from '@/store/useCartStore'
 import { motion } from 'framer-motion'
 import { useIsMounted } from '@/hooks/useIsMounted'
-import { IconButton } from '@/components/shared/IconButton'
-import { Container } from '@/components/shared/Container'
-import { t } from '@/lib/i18n'
 
 export function Header() {
     const totalItems = useCartStore((state) => state.getTotalItems())
@@ -15,16 +12,16 @@ export function Header() {
 
     return (
         <header className='border-b sticky top-0 z-50 bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/60'>
-            <Container className='py-4'>
+            <div className='container mx-auto px-4 py-4'>
                 <nav
                     className='flex items-center justify-between'
                     role='navigation'
-                    aria-label='Navegación principal'>
+                    aria-label='Main navigation'>
                     <div className='flex items-center gap-8'>
                         <Link
                             href='/'
                             className='text-2xl font-bold focus-visible-ring rounded'
-                            aria-label='StyleHub Inicio'>
+                            aria-label='StyleHub Home'>
                             StyleHub
                         </Link>
                         <ul className='hidden md:flex gap-6' role='menubar'>
@@ -33,7 +30,7 @@ export function Header() {
                                     href='/products'
                                     className='hover:opacity-70 transition-opacity focus-visible-ring rounded'
                                     role='menuitem'>
-                                    {t('header.shop')}
+                                    Shop
                                 </Link>
                             </li>
                             <li role='none'>
@@ -41,7 +38,7 @@ export function Header() {
                                     href='/products'
                                     className='hover:opacity-70 transition-opacity focus-visible-ring rounded'
                                     role='menuitem'>
-                                    {t('header.newArrivals')}
+                                    New Arrivals
                                 </Link>
                             </li>
                             <li role='none'>
@@ -49,7 +46,7 @@ export function Header() {
                                     href='/products'
                                     className='hover:opacity-70 transition-opacity focus-visible-ring rounded'
                                     role='menuitem'>
-                                    {t('header.collections')}
+                                    Collections
                                 </Link>
                             </li>
                             <li role='none'>
@@ -57,20 +54,25 @@ export function Header() {
                                     href='/about'
                                     className='hover:opacity-70 transition-opacity focus-visible-ring rounded'
                                     role='menuitem'>
-                                    {t('header.about')}
+                                    About
                                 </Link>
                             </li>
                         </ul>
                     </div>
                     <div className='flex items-center gap-4'>
-                        <IconButton
-                            icon={Search}
-                            ariaLabel={t('header.search')}
-                        />
+                        <button
+                            className='p-2 hover:bg-gray-100 rounded-full transition-colors focus-visible-ring'
+                            aria-label='Search'>
+                            <Search className='w-5 h-5' aria-hidden='true' />
+                        </button>
                         <Link
                             href='/cart'
                             className='p-2 hover:bg-gray-100 rounded-full transition-colors relative focus-visible-ring'
-                            aria-label={`${t('header.cart')} con ${totalItems} artículos`}>
+                            aria-label={
+                                isMounted
+                                    ? `Shopping cart with ${totalItems} items`
+                                    : 'Shopping cart'
+                            }>
                             <ShoppingCart
                                 className='w-5 h-5'
                                 aria-hidden='true'
@@ -80,19 +82,20 @@ export function Header() {
                                     initial={{ scale: 0 }}
                                     animate={{ scale: 1 }}
                                     className='absolute top-0 right-0 bg-black text-white text-xs rounded-full w-5 h-5 flex items-center justify-center'
-                                    aria-label={`${totalItems} artículos en el carrito`}>
+                                    aria-label={`${totalItems} items in cart`}>
                                     {totalItems}
                                 </motion.span>
                             )}
                         </Link>
-                        <IconButton
-                            icon={Menu}
-                            ariaLabel={t('header.menu')}
-                            className='md:hidden'
-                        />
+                        <button
+                            className='p-2 md:hidden hover:bg-gray-100 rounded-full transition-colors focus-visible-ring'
+                            aria-label='Menu'
+                            aria-expanded='false'>
+                            <Menu className='w-5 h-5' aria-hidden='true' />
+                        </button>
                     </div>
                 </nav>
-            </Container>
+            </div>
         </header>
     )
 }
