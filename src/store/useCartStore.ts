@@ -13,8 +13,8 @@ export interface CartItem extends Product {
 interface CartStore {
   items: CartItem[];
   addItem: (product: Product, quantity?: number, size?: string, color?: string) => void;
-  removeItem: (productId: number) => void;
-  updateQuantity: (productId: number, quantity: number) => void;
+  removeItem: (productId: number, size?: string, color?: string) => void;
+  updateQuantity: (productId: number, quantity: number, size?: string, color?: string) => void;
   clearCart: () => void;
   getTotalItems: () => number;
   getTotalPrice: () => number;
@@ -58,20 +58,31 @@ export const useCartStore = create<CartStore>()(
           };
         });
       },
-      removeItem: (productId) => {
+      removeItem: (productId, size, color) => {
         set((state) => ({
-          items: state.items.filter((item) => item.id !== productId),
+          items: state.items.filter(
+            (item) =>
+              !(
+                item.id === productId &&
+                item.selectedSize === size &&
+                item.selectedColor === color
+              )
+          ),
         }));
       },
-      updateQuantity: (productId, quantity) => {
+      updateQuantity: (productId, quantity, size, color) => {
         if (quantity <= 0) {
-          get().removeItem(productId);
+          get().removeItem(productId, size, color);
           return;
         }
 
         set((state) => ({
           items: state.items.map((item) =>
-            item.id === productId ? { ...item, quantity } : item
+            item.id === productId &&
+            item.selectedSize === size &&
+            item.selectedColor === color
+              ? { ...item, quantity }
+              : item
           ),
         }));
       },
