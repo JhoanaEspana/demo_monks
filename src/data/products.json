@@ -1,69 +1,68 @@
 [
-  {
-    "id": 1,
-    "title": "Premium Wireless Headphones",
-    "price": 299,
-    "image": "https://images.unsplash.com/photo-1759459981078-35c1befc695b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBwcm9kdWN0c3xlbnwxfHx8fDE3NjUzMDE4NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-    "category": "Tech",
-    "rating": 5,
-    "description": "Experience premium quality with our Premium Wireless Headphones. Crafted with attention to detail and designed for those who appreciate excellence.",
-    "inStock": true,
-    "stock": 45
-  },
-  {
-    "id": 2,
-    "title": "Designer Cotton Shirt",
-    "price": 89,
-    "image": "https://images.unsplash.com/photo-1532453288672-3a27e9be9efd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmYXNoaW9uJTIwY2xvdGhpbmd8ZW58MXx8fHwxNzY1MjUzNzc2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-    "category": "Fashion",
-    "rating": 4,
-    "description": "Perfect for everyday use or special occasions, this Designer Cotton Shirt combines style, comfort, and durability.",
-    "inStock": true,
-    "stock": 32
-  },
-  {
-    "id": 3,
-    "title": "Smart Watch Pro",
-    "price": 399,
-    "image": "https://images.unsplash.com/photo-1491933382434-500287f9b54b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0ZWNoJTIwZ2FkZ2V0fGVufDF8fHx8MTc2NTI1NDAwOXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-    "category": "Tech",
-    "rating": 5,
-    "description": "The Smart Watch Pro is the perfect companion for your active lifestyle, featuring advanced health tracking and connectivity.",
-    "inStock": true,
-    "stock": 28
-  },
-  {
-    "id": 4,
-    "title": "Minimalist Vase Set",
-    "price": 129,
-    "image": "https://images.unsplash.com/photo-1616046229478-9901c5536a45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxob21lJTIwZGVjb3J8ZW58MXx8fHwxNzY1Mjc0NzI2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-    "category": "Home",
-    "rating": 4,
-    "description": "Elevate your home decor with this elegant Minimalist Vase Set, designed to complement any interior style.",
-    "inStock": true,
-    "stock": 15
-  },
-  {
-    "id": 5,
-    "title": "Luxury Chronograph Watch",
-    "price": 549,
-    "image": "https://images.unsplash.com/photo-1762513461072-5008c7f6511d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhY2Nlc3NvcmllcyUyMHdhdGNofGVufDF8fHx8MTc2NTMwMTg2N3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-    "category": "Accessories",
-    "rating": 5,
-    "description": "A timeless piece of craftsmanship, the Luxury Chronograph Watch combines precision engineering with elegant design.",
-    "inStock": true,
-    "stock": 12
-  },
-  {
-    "id": 6,
-    "title": "Premium Sneakers",
-    "price": 179,
-    "image": "https://images.unsplash.com/photo-1656944227480-98180d2a5155?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzbmVha2VycyUyMHNob2VzfGVufDF8fHx8MTc2NTI0NTc1Nnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-    "category": "Fashion",
-    "rating": 5,
-    "description": "Step up your style game with these Premium Sneakers, featuring superior comfort and contemporary design.",
-    "inStock": true,
-    "stock": 38
-  }
+    {
+        "id": 1,
+        "title": "Premium Wireless Headphones",
+        "price": 299,
+        "image": "https://images.unsplash.com/photo-1759459981078-35c1befc695b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBwcm9kdWN0c3xlbnwxfHx8fDE3NjUzMDE4NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+        "category": "Tech",
+        "rating": 5,
+        "description": "Experience premium quality with our Premium Wireless Headphones. Crafted with attention to detail and designed for those who appreciate excellence.",
+        "inStock": true,
+        "stock": 45
+    },
+    {
+        "id": 2,
+        "title": "Designer Cotton Shirt",
+        "price": 89,
+        "image": "https://images.unsplash.com/photo-1532453288672-3a27e9be9efd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmYXNoaW9uJTIwY2xvdGhpbmd8ZW58MXx8fHwxNzY1MjUzNzc2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+        "category": "Fashion",
+        "rating": 4,
+        "description": "Perfect for everyday use or special occasions, this Designer Cotton Shirt combines style, comfort, and durability.",
+        "inStock": true,
+        "stock": 32
+    },
+    {
+        "id": 3,
+        "title": "Smart Watch Pro",
+        "price": 399,
+        "image": "https://images.unsplash.com/photo-1491933382434-500287f9b54b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0ZWNoJTIwZ2FkZ2V0fGVufDF8fHx8MTc2NTI1NDAwOXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+        "category": "Tech",
+        "rating": 5,
+        "description": "The Smart Watch Pro is the perfect companion for your active lifestyle, featuring advanced health tracking and connectivity.",
+        "inStock": true,
+        "stock": 28
+    },
+    {
+        "id": 4,
+        "title": "Minimalist Vase Set",
+        "price": 129,
+        "image": "https://images.unsplash.com/photo-1616046229478-9901c5536a45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxob21lJTIwZGVjb3J8ZW58MXx8fHwxNzY1Mjc0NzI2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+        "category": "Home",
+        "rating": 4,
+        "description": "Elevate your home decor with this elegant Minimalist Vase Set, designed to complement any interior style.",
+        "inStock": true,
+        "stock": 15
+    },
+    {
+        "id": 5,
+        "title": "Luxury Chronograph Watch",
+        "price": 549,
+        "image": "https://images.unsplash.com/photo-1762513461072-5008c7f6511d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhY2Nlc3NvcmllcyUyMHdhdGNofGVufDF8fHx8MTc2NTMwMTg2N3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+        "category": "Accessories",
+        "rating": 5,
+        "description": "A timeless piece of craftsmanship, the Luxury Chronograph Watch combines precision engineering with elegant design.",
+        "inStock": true,
+        "stock": 12
+    },
+    {
+        "id": 6,
+        "title": "Premium Sneakers",
+        "price": 179,
+        "image": "https://images.unsplash.com/photo-1656944227480-98180d2a5155?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzbmVha2VycyUyMHNob2VzfGVufDF8fHx8MTc2NTI0NTc1Nnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+        "category": "Fashion",
+        "rating": 5,
+        "description": "Step up your style game with these Premium Sneakers, featuring superior comfort and contemporary design.",
+        "inStock": true,
+        "stock": 38
+    }
 ]
-

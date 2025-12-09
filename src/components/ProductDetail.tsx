@@ -9,7 +9,6 @@ import {
     Minus,
     Plus,
     ShoppingCart,
-    Star,
     ChevronLeft,
 } from 'lucide-react'
 import { motion, AnimatePresence } from 'framer-motion'
@@ -17,6 +16,7 @@ import { useCartStore } from '@/store/useCartStore'
 import { useFavoritesStore } from '@/store/useFavoritesStore'
 import type { ProductDetail } from '@/lib/schemas/product.schema'
 import { useIsMounted } from '@/hooks/useIsMounted'
+import { Rating } from '@/components/shared/Rating'
 
 interface ProductDetailProps {
     product: ProductDetail
@@ -148,28 +148,11 @@ export function ProductDetail({ product }: ProductDetailProps) {
                             <h1 id='product-title' className='text-3xl mb-2'>
                                 {product.title}
                             </h1>
-                            <div
-                                className='flex items-center gap-2 mb-4'
-                                role='img'
-                                aria-label={`Rating: ${product.rating} out of 5 stars`}>
-                                <div
-                                    className='flex items-center'
-                                    aria-hidden='true'>
-                                    {[...Array(5)].map((_, i) => (
-                                        <Star
-                                            key={i}
-                                            className={`w-5 h-5 ${
-                                                i < product.rating
-                                                    ? 'fill-yellow-400 text-yellow-400'
-                                                    : 'text-gray-300'
-                                            }`}
-                                        />
-                                    ))}
-                                </div>
-                                <span className='text-gray-600'>
-                                    {product.rating}.0 ({product.reviews}{' '}
-                                    reviews)
-                                </span>
+                            <div className='mb-4'>
+                                <Rating
+                                    rating={product.rating}
+                                    reviews={product.reviews}
+                                />
                             </div>
                             <p className='text-3xl mb-6 font-semibold'>
                                 ${product.price}
