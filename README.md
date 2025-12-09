@@ -1,6 +1,6 @@
 # StyleHub - Next.js E-commerce
 
-Una aplicación de e-commerce moderna diseñada en figma y construida con Next.js 15, TypeScript, Tailwind CSS, Zustand, y las mejores prácticas de desarrollo.
+Una aplicación de e-commerce moderna diseñada en figma y construida con Next.js, TypeScript, Tailwind CSS, Zustand, y las mejores prácticas de desarrollo.
 
 ## 🚀 Características
 
