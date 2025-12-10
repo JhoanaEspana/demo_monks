@@ -10,10 +10,10 @@ export function ProductGrid() {
                 <div className='flex items-center justify-between mb-10'>
                     <div>
                         <h2 id='products-heading' className='text-4xl mb-2'>
-                            Featured Products
+                            Productos Destacados
                         </h2>
                         <p className='text-gray-600'>
-                            Discover our handpicked selection
+                            Descubre nuestra selección de productos destacados
                         </p>
                     </div>
                 </div>

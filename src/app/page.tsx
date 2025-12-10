@@ -5,7 +5,7 @@ import { Footer } from '@/components/Footer'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-    title: 'Inicio',
+    title: 'Demo jhoana España - Monks',
     description:
         'Descubre nuestra colección curada de productos premium. Desde moda hasta tecnología, encuentra todo lo que necesitas para expresarte.',
 }
