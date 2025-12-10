@@ -1,7 +1,8 @@
 {
     "1": {
         "id": 1,
-        "title": "Premium Wireless Headphones",
+        "slug": "audifonos-inalambricos-premium",
+        "title": "Audífonos Inalámbricos Premium",
         "price": 299,
         "image": "https://images.unsplash.com/photo-1759459981078-35c1befc695b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBwcm9kdWN0c3xlbnwxfHx8fDE3NjUzMDE4NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
         "images": [
@@ -10,33 +11,34 @@
             "https://images.unsplash.com/photo-1759459981078-35c1befc695b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBwcm9kdWN0c3xlbnwxfHx8fDE3NjUzMDE4NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
             "https://images.unsplash.com/photo-1759459981078-35c1befc695b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBwcm9kdWN0c3xlbnwxfHx8fDE3NjUzMDE4NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
         ],
-        "category": "Tech",
+        "category": "Tecnología",
         "rating": 5,
         "reviews": 234,
-        "description": "Experience premium quality with our Premium Wireless Headphones. Crafted with attention to detail and designed for those who appreciate excellence. Perfect for everyday use or special occasions, this product combines style, comfort, and durability. Made from high-quality materials that ensure long-lasting performance.",
+        "description": "Experimenta una calidad superior con nuestros Audífonos Inalámbricos Premium. Diseñados con atención al detalle para quienes aprecian la excelencia. Perfectos para uso diario o ocasiones especiales, este producto combina estilo, comodidad y durabilidad. Fabricados con materiales de alta calidad que garantizan un rendimiento duradero.",
         "specifications": {
-            "material": "Premium Quality",
+            "material": "Calidad Premium",
             "weight": "350g",
-            "dimensions": "Standard",
-            "care": "Follow label instructions",
-            "origin": "Imported",
-            "battery": "30 hours",
+            "dimensions": "Estándar",
+            "care": "Seguir las instrucciones de la etiqueta",
+            "origin": "Importado",
+            "battery": "30 horas",
             "connectivity": "Bluetooth 5.0"
         },
         "shipping": {
             "freeShippingThreshold": 100,
-            "standardDelivery": "3-5 business days",
-            "expressDelivery": "1-2 business days",
-            "returnPolicy": "30-day return policy. Items must be unused and in original packaging."
+            "standardDelivery": "3-5 días hábiles",
+            "expressDelivery": "1-2 días hábiles",
+            "returnPolicy": "Política de devolución de 30 días. Los artículos deben estar sin usar y en su empaque original."
         },
         "inStock": true,
         "stock": 45,
-        "sizes": ["One Size"],
-        "colors": ["Black", "White", "Gray"]
+        "sizes": ["Talla Única"],
+        "colors": ["Negro", "Blanco", "Gris"]
     },
     "2": {
         "id": 2,
-        "title": "Designer Cotton Shirt",
+        "slug": "camisa-algodon-disenador",
+        "title": "Camisa de Algodón de Diseñador",
         "price": 89,
         "image": "https://images.unsplash.com/photo-1532453288672-3a27e9be9efd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmYXNoaW9uJTIwY2xvdGhpbmd8ZW58MXx8fHwxNzY1MjUzNzc2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
         "images": [
@@ -45,30 +47,31 @@
             "https://images.unsplash.com/photo-1532453288672-3a27e9be9efd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmYXNoaW9uJTIwY2xvdGhpbmd8ZW58MXx8fHwxNzY1MjUzNzc2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
             "https://images.unsplash.com/photo-1532453288672-3a27e9be9efd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmYXNoaW9uJTIwY2xvdGhpbmd8ZW58MXx8fHwxNzY1MjUzNzc2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
         ],
-        "category": "Fashion",
+        "category": "Moda",
         "rating": 4,
         "reviews": 189,
-        "description": "Perfect for everyday use or special occasions, this Designer Cotton Shirt combines style, comfort, and durability. Made from high-quality materials that ensure long-lasting performance.",
+        "description": "Perfecta para el uso diario o ocasiones especiales, esta Camisa de Algodón de Diseñador combina estilo, comodidad y durabilidad. Fabricada con materiales de alta calidad que garantizan un rendimiento duradero.",
         "specifications": {
-            "material": "100% Premium Cotton",
+            "material": "100% Algodón Premium",
             "weight": "250g",
-            "dimensions": "Standard Sizing",
-            "care": "Machine wash cold, tumble dry low",
-            "origin": "Imported"
+            "dimensions": "Tallas Estándar",
+            "care": "Lavar en frío, secar en secadora a temperatura baja",
+            "origin": "Importado"
         },
         "shipping": {
             "freeShippingThreshold": 100,
-            "standardDelivery": "3-5 business days",
-            "expressDelivery": "1-2 business days",
-            "returnPolicy": "30-day return policy. Items must be unused and in original packaging."
+            "standardDelivery": "3-5 días hábiles",
+            "expressDelivery": "1-2 días hábiles",
+            "returnPolicy": "Política de devolución de 30 días. Los artículos deben estar sin usar y en su empaque original."
         },
         "inStock": true,
         "stock": 32,
         "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
-        "colors": ["Black", "White", "Navy", "Gray"]
+        "colors": ["Negro", "Blanco", "Azul Marino", "Gris"]
     },
     "3": {
         "id": 3,
+        "slug": "smart-watch-pro",
         "title": "Smart Watch Pro",
         "price": 399,
         "image": "https://images.unsplash.com/photo-1491933382434-500287f9b54b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0ZWNoJTIwZ2FkZ2V0fGVufDF8fHx8MTc2NTI1NDAwOXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
@@ -78,33 +81,34 @@
             "https://images.unsplash.com/photo-1491933382434-500287f9b54b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0ZWNoJTIwZ2FkZ2V0fGVufDF8fHx8MTc2NTI1NDAwOXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
             "https://images.unsplash.com/photo-1491933382434-500287f9b54b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0ZWNoJTIwZ2FkZ2V0fGVufDF8fHx8MTc2NTI1NDAwOXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
         ],
-        "category": "Tech",
+        "category": "Tecnología",
         "rating": 5,
         "reviews": 312,
-        "description": "The Smart Watch Pro is the perfect companion for your active lifestyle, featuring advanced health tracking and connectivity. Made from high-quality materials that ensure long-lasting performance.",
+        "description": "El Smart Watch Pro es el compañero perfecto para tu estilo de vida activo, con seguimiento avanzado de salud y conectividad. Fabricado con materiales de alta calidad que garantizan un rendimiento duradero.",
         "specifications": {
-            "material": "Premium Quality",
+            "material": "Calidad Premium",
             "weight": "45g",
-            "dimensions": "42mm case",
-            "care": "Water resistant up to 50m",
-            "origin": "Imported",
-            "battery": "7 days",
+            "dimensions": "Caja de 42mm",
+            "care": "Resistente al agua hasta 50m",
+            "origin": "Importado",
+            "battery": "7 días",
             "connectivity": "Bluetooth 5.2, GPS, NFC"
         },
         "shipping": {
             "freeShippingThreshold": 100,
-            "standardDelivery": "3-5 business days",
-            "expressDelivery": "1-2 business days",
-            "returnPolicy": "30-day return policy. Items must be unused and in original packaging."
+            "standardDelivery": "3-5 días hábiles",
+            "expressDelivery": "1-2 días hábiles",
+            "returnPolicy": "Política de devolución de 30 días. Los artículos deben estar sin usar y en su empaque original."
         },
         "inStock": true,
         "stock": 28,
-        "sizes": ["One Size"],
-        "colors": ["Black", "Silver", "Rose Gold"]
+        "sizes": ["Talla Única"],
+        "colors": ["Negro", "Plateado", "Rosa Dorado"]
     },
     "4": {
         "id": 4,
-        "title": "Minimalist Vase Set",
+        "slug": "set-jarrones-minimalistas",
+        "title": "Set de Jarrones Minimalistas",
         "price": 129,
         "image": "https://images.unsplash.com/photo-1616046229478-9901c5536a45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxob21lJTIwZGVjb3J8ZW58MXx8fHwxNzY1Mjc0NzI2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
         "images": [
@@ -113,31 +117,32 @@
             "https://images.unsplash.com/photo-1616046229478-9901c5536a45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxob21lJTIwZGVjb3J8ZW58MXx8fHwxNzY1Mjc0NzI2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
             "https://images.unsplash.com/photo-1616046229478-9901c5536a45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxob21lJTIwZGVjb3J8ZW58MXx8fHwxNzY1Mjc0NzI2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
         ],
-        "category": "Home",
+        "category": "Hogar",
         "rating": 4,
         "reviews": 156,
-        "description": "Elevate your home decor with this elegant Minimalist Vase Set, designed to complement any interior style. Made from high-quality materials that ensure long-lasting performance.",
+        "description": "Eleva la decoración de tu hogar con este elegante Set de Jarrones Minimalistas, diseñado para complementar cualquier estilo interior. Fabricado con materiales de alta calidad que garantizan un rendimiento duradero.",
         "specifications": {
-            "material": "Ceramic",
+            "material": "Cerámica",
             "weight": "800g",
-            "dimensions": "Set of 3 (various sizes)",
-            "care": "Hand wash only",
-            "origin": "Imported"
+            "dimensions": "Set de 3 (varios tamaños)",
+            "care": "Solo lavar a mano",
+            "origin": "Importado"
         },
         "shipping": {
             "freeShippingThreshold": 100,
-            "standardDelivery": "3-5 business days",
-            "expressDelivery": "1-2 business days",
-            "returnPolicy": "30-day return policy. Items must be unused and in original packaging."
+            "standardDelivery": "3-5 días hábiles",
+            "expressDelivery": "1-2 días hábiles",
+            "returnPolicy": "Política de devolución de 30 días. Los artículos deben estar sin usar y en su empaque original."
         },
         "inStock": true,
         "stock": 15,
-        "sizes": ["One Size"],
-        "colors": ["White", "Black", "Beige"]
+        "sizes": ["Talla Única"],
+        "colors": ["Blanco", "Negro", "Beige"]
     },
     "5": {
         "id": 5,
-        "title": "Luxury Chronograph Watch",
+        "slug": "reloj-cronografo-lujo",
+        "title": "Reloj Cronógrafo de Lujo",
         "price": 549,
         "image": "https://images.unsplash.com/photo-1762513461072-5008c7f6511d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhY2Nlc3NvcmllcyUyMHdhdGNofGVufDF8fHx8MTc2NTMwMTg2N3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
         "images": [
@@ -146,32 +151,33 @@
             "https://images.unsplash.com/photo-1762513461072-5008c7f6511d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhY2Nlc3NvcmllcyUyMHdhdGNofGVufDF8fHx8MTc2NTMwMTg2N3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
             "https://images.unsplash.com/photo-1762513461072-5008c7f6511d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhY2Nlc3NvcmllcyUyMHdhdGNofGVufDF8fHx8MTc2NTMwMTg2N3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
         ],
-        "category": "Accessories",
+        "category": "Accesorios",
         "rating": 3,
         "reviews": 278,
-        "description": "A timeless piece of craftsmanship, the Luxury Chronograph Watch combines precision engineering with elegant design. Made from high-quality materials that ensure long-lasting performance.",
+        "description": "Una pieza atemporal de artesanía, el Reloj Cronógrafo de Lujo combina ingeniería de precisión con un diseño elegante. Fabricado con materiales de alta calidad que garantizan un rendimiento duradero.",
         "specifications": {
-            "material": "Stainless Steel, Sapphire Crystal",
+            "material": "Acero Inoxidable, Cristal de Zafiro",
             "weight": "120g",
-            "dimensions": "42mm case",
-            "care": "Water resistant up to 100m",
-            "origin": "Swiss Made",
-            "movement": "Automatic"
+            "dimensions": "Caja de 42mm",
+            "care": "Resistente al agua hasta 100m",
+            "origin": "Fabricado en Suiza",
+            "movement": "Automático"
         },
         "shipping": {
             "freeShippingThreshold": 100,
-            "standardDelivery": "3-5 business days",
-            "expressDelivery": "1-2 business days",
-            "returnPolicy": "30-day return policy. Items must be unused and in original packaging."
+            "standardDelivery": "3-5 días hábiles",
+            "expressDelivery": "1-2 días hábiles",
+            "returnPolicy": "Política de devolución de 30 días. Los artículos deben estar sin usar y en su empaque original."
         },
         "inStock": true,
         "stock": 12,
-        "sizes": ["One Size"],
-        "colors": ["Silver", "Gold", "Rose Gold"]
+        "sizes": ["Talla Única"],
+        "colors": ["Plateado", "Dorado", "Rosa Dorado"]
     },
     "6": {
         "id": 6,
-        "title": "Premium Sneakers",
+        "slug": "zapatillas-premium",
+        "title": "Zapatillas Premium",
         "price": 179,
         "image": "https://images.unsplash.com/photo-1656944227480-98180d2a5155?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzbmVha2VycyUyMHNob2VzfGVufDF8fHx8MTc2NTI0NTc1Nnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
         "images": [
@@ -180,26 +186,26 @@
             "https://images.unsplash.com/photo-1656944227480-98180d2a5155?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzbmVha2VycyUyMHNob2VzfGVufDF8fHx8MTc2NTI0NTc1Nnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
             "https://images.unsplash.com/photo-1656944227480-98180d2a5155?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzbmVha2VycyUyMHNob2VzfGVufDF8fHx8MTc2NTI0NTc1Nnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
         ],
-        "category": "Fashion",
+        "category": "Moda",
         "rating": 5,
         "reviews": 421,
-        "description": "Step up your style game with these Premium Sneakers, featuring superior comfort and contemporary design. Made from high-quality materials that ensure long-lasting performance.",
+        "description": "Mejora tu estilo con estas Zapatillas Premium, que ofrecen comodidad superior y un diseño contemporáneo. Fabricadas con materiales de alta calidad que garantizan un rendimiento duradero.",
         "specifications": {
-            "material": "Premium Leather and Mesh",
-            "weight": "320g per shoe",
-            "dimensions": "Standard Sizing",
-            "care": "Wipe clean with damp cloth",
-            "origin": "Imported"
+            "material": "Cuero Premium y Malla",
+            "weight": "320g por zapato",
+            "dimensions": "Tallas Estándar",
+            "care": "Limpiar con paño húmedo",
+            "origin": "Importado"
         },
         "shipping": {
             "freeShippingThreshold": 100,
-            "standardDelivery": "3-5 business days",
-            "expressDelivery": "1-2 business days",
-            "returnPolicy": "30-day return policy. Items must be unused and in original packaging."
+            "standardDelivery": "3-5 días hábiles",
+            "expressDelivery": "1-2 días hábiles",
+            "returnPolicy": "Política de devolución de 30 días. Los artículos deben estar sin usar y en su empaque original."
         },
         "inStock": true,
         "stock": 38,
         "sizes": ["7", "8", "9", "10", "11", "12"],
-        "colors": ["Black", "White", "Gray", "Navy"]
+        "colors": ["Negro", "Blanco", "Gris", "Azul Marino"]
     }
 }

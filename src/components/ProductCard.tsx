@@ -8,6 +8,7 @@ import { useCartStore } from '@/store/useCartStore'
 import { useFavoritesStore } from '@/store/useFavoritesStore'
 import type { Product } from '@/lib/schemas/product.schema'
 import { useIsMounted } from '@/hooks/useIsMounted'
+import { getProductSlugById } from '@/lib/data/products'
 
 interface ProductCardProps extends Product {
     index?: number
@@ -26,6 +27,7 @@ export function ProductCard({
     const toggleFavorite = useFavoritesStore((state) => state.toggleFavorite)
     const isFavorite = useFavoritesStore((state) => state.isFavorite(id))
     const isMounted = useIsMounted()
+    const slug = getProductSlugById(id) || String(id)
     const product: Product = {
         id,
         title,
@@ -54,7 +56,7 @@ export function ProductCard({
             transition={{ duration: 0.4, delay: index * 0.1 }}
             className='group'>
             <Link
-                href={`/products/${id}`}
+                href={`/product/${slug}`}
                 className='block cursor-pointer focus-visible-ring rounded-lg'
                 aria-label={`Ver detalles de ${title}`}>
                 <div className='relative overflow-hidden rounded-lg mb-4 bg-gray-100 aspect-square'>

@@ -7,6 +7,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { useCartStore, type CartItem } from '@/store/useCartStore'
 import { QuantitySelector } from '@/components/shared/QuantitySelector'
 import { useIsMounted } from '@/hooks/useIsMounted'
+import { getProductSlugById } from '@/lib/data/products'
 
 export function Cart() {
     const items = useCartStore((state) => state.items)
@@ -97,7 +98,7 @@ export function Cart() {
                                     className="bg-white border rounded-lg p-4 md:p-6 flex gap-4 md:gap-6"
                                 >
                                     <Link
-                                        href={`/products/${item.id}`}
+                                        href={`/product/${getProductSlugById(item.id) || item.id}`}
                                         className="relative w-24 h-24 md:w-32 md:h-32 flex-shrink-0 bg-gray-100 rounded-lg overflow-hidden group"
                                     >
                                         <Image
@@ -113,7 +114,7 @@ export function Cart() {
                                         <div className="flex justify-between items-start mb-2">
                                             <div className="flex-1 min-w-0">
                                                 <Link
-                                                    href={`/products/${item.id}`}
+                                                    href={`/product/${getProductSlugById(item.id) || item.id}`}
                                                     className="text-lg font-semibold hover:text-gray-600 transition-colors line-clamp-2"
                                                 >
                                                     {item.title}

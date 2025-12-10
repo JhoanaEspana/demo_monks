@@ -29,6 +29,20 @@ export function getProductDetailById(
     return productsDetail[idString]
 }
 
+// Función helper para obtener producto detallado por slug
+export function getProductDetailBySlug(
+    slug: string
+): ProductDetail | undefined {
+    return Object.values(productsDetail).find((product) => product.slug === slug)
+}
+
+// Función helper para obtener slug por ID
+export function getProductSlugById(id: number | string): string | undefined {
+    const idString = String(id)
+    const product = productsDetail[idString]
+    return product?.slug
+}
+
 // Función para validar un producto
 export function validateProduct(data: unknown): Product {
     return ProductSchema.parse(data)

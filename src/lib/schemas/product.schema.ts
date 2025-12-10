@@ -38,6 +38,7 @@ export const ShippingInfoSchema = z.object({
 // Schema para producto detallado
 export const ProductDetailSchema = z.object({
     id: z.number().int().positive(),
+    slug: z.string().min(1),
     title: z.string().min(1),
     price: z.number().positive(),
     image: z.string().url(),

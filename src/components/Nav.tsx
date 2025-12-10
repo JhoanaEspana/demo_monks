@@ -31,22 +31,7 @@ export function Nav() {
                             Tienda
                         </Link>
                     </li>
-                    <li role='none'>
-                        <Link
-                            href='/products'
-                            className='hover:opacity-70 transition-opacity focus-visible-ring rounded'
-                            role='menuitem'>
-                            Novedades
-                        </Link>
-                    </li>
-                    <li role='none'>
-                        <Link
-                            href='/products'
-                            className='hover:opacity-70 transition-opacity focus-visible-ring rounded'
-                            role='menuitem'>
-                            Colecciones
-                        </Link>
-                    </li>
+
                     <li role='none'>
                         <Link
                             href='https://www.linkedin.com/in/jhoespana/'

@@ -45,7 +45,7 @@ export function buildProductJsonLd(
             availability: product.inStock
                 ? 'https://schema.org/InStock'
                 : 'https://schema.org/OutOfStock',
-            url: `https://stylehub.com/products/${product.id}`,
+            url: `https://stylehub.com/product/${product.slug}`,
             itemCondition: 'https://schema.org/NewCondition',
             priceValidUntil: new Date(Date.now() + 365 * 24 * 60 * 60 * 1000)
                 .toISOString()
@@ -99,7 +99,7 @@ export function buildBreadcrumbJsonLd(
                 '@type': 'ListItem',
                 position: 3,
                 name: product.title,
-                item: `https://stylehub.com/products/${product.id}`,
+                item: `https://stylehub.com/product/${product.slug}`,
             },
         ],
     }

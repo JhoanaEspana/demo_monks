@@ -22,6 +22,12 @@ jest.mock('@/store/useFavoritesStore', () => ({
   })),
 }));
 
+// Mock getProductSlugById
+jest.mock('@/lib/data/products', () => ({
+  ...jest.requireActual('@/lib/data/products'),
+  getProductSlugById: jest.fn((id) => `test-product-${id}`),
+}));
+
 const mockProduct = {
   id: 1,
   title: 'Test Product',
@@ -46,7 +52,7 @@ describe('ProductCard', () => {
     render(<ProductCard {...mockProduct} />);
 
     const link = screen.getByRole('link');
-    expect(link).toHaveAttribute('href', '/products/1');
+    expect(link).toHaveAttribute('href', '/product/test-product-1');
   });
 
   it('displays correct rating stars', () => {
