@@ -26,7 +26,7 @@ export function ProductDetail({ product }: ProductDetailProps) {
     const [selectedImage, setSelectedImage] = useState(0)
     const [selectedSize, setSelectedSize] = useState(product.sizes[0] || 'M')
     const [selectedColor, setSelectedColor] = useState(
-        product.colors[0] || 'Black'
+        product.colors[0] || 'Negro'
     )
     const [quantity, setQuantity] = useState(1)
     const [activeTab, setActiveTab] = useState<
@@ -66,15 +66,34 @@ export function ProductDetail({ product }: ProductDetailProps) {
         )
     }
 
-    const colorMap: Record<string, string> = {
-        White: '#ffffff',
-        Gray: '#9ca3af',
-        Navy: '#1e3a8a',
-        Black: '#000000',
-        Silver: '#c0c0c0',
-        Gold: '#ffd700',
-        'Rose Gold': '#e8b4b8',
-        Beige: '#f5f5dc',
+    const getColorValue = (colorName: string): string => {
+        const colorMap: Record<string, string> = {
+            // Colores en español
+            Blanco: '#ffffff',
+            Gris: '#9ca3af',
+            'Azul Marino': '#1e3a8a',
+            Negro: '#000000',
+            Plateado: '#c0c0c0',
+            Dorado: '#ffd700',
+            'Rosa Dorado': '#e8b4b8',
+            Beige: '#f5f5dc',
+            // Colores en inglés (para compatibilidad)
+            White: '#ffffff',
+            Gray: '#9ca3af',
+            Navy: '#1e3a8a',
+            Black: '#000000',
+            Silver: '#c0c0c0',
+            Gold: '#ffd700',
+            'Rose Gold': '#e8b4b8',
+        }
+
+        // Buscar en el mapa (case-insensitive)
+        const normalizedColor = colorName.trim()
+        return (
+            colorMap[normalizedColor] ||
+            colorMap[normalizedColor.toLowerCase()] ||
+            '#cccccc'
+        )
     }
 
     return (
@@ -159,7 +178,6 @@ export function ProductDetail({ product }: ProductDetailProps) {
                             </p>
                         </div>
 
-                        {/* Color Selection */}
                         {product.colors.length > 0 && (
                             <div className='mb-6'>
                                 <label className='block mb-3'>
@@ -172,31 +190,42 @@ export function ProductDetail({ product }: ProductDetailProps) {
                                     className='flex gap-3'
                                     role='radiogroup'
                                     aria-label='Selección de color'>
-                                    {product.colors.map((color) => (
-                                        <button
-                                            key={color}
-                                            onClick={() =>
-                                                setSelectedColor(color)
-                                            }
-                                            className={`w-12 h-12 rounded-full border-2 transition-all focus-visible-ring ${
-                                                selectedColor === color
-                                                    ? 'border-black scale-110'
-                                                    : 'border-gray-300'
-                                            }`}
-                                            style={{
-                                                backgroundColor:
-                                                    colorMap[color] || color,
-                                            }}
-                                            aria-label={`Seleccionar color ${color}`}
-                                            aria-pressed={
-                                                selectedColor === color
-                                            }
-                                            role='radio'>
-                                            <span className='sr-only'>
-                                                {color}
-                                            </span>
-                                        </button>
-                                    ))}
+                                    {product.colors.map((color) => {
+                                        const colorValue = getColorValue(color)
+                                        const isLightColor = [
+                                            '#ffffff',
+                                            '#f5f5dc',
+                                            '#c0c0c0',
+                                            '#e8b4b8',
+                                        ].includes(colorValue)
+                                        const isSelected =
+                                            selectedColor === color
+
+                                        return (
+                                            <button
+                                                key={color}
+                                                onClick={() =>
+                                                    setSelectedColor(color)
+                                                }
+                                                className={`w-12 h-12 rounded-full border-2 transition-all focus-visible-ring ${
+                                                    isSelected
+                                                        ? 'border-black scale-110 shadow-lg'
+                                                        : isLightColor
+                                                        ? 'border-gray-400'
+                                                        : 'border-gray-300'
+                                                }`}
+                                                style={{
+                                                    backgroundColor: colorValue,
+                                                }}
+                                                aria-label={`Seleccionar color ${color}`}
+                                                aria-pressed={isSelected}
+                                                role='radio'>
+                                                <span className='sr-only'>
+                                                    {color}
+                                                </span>
+                                            </button>
+                                        )
+                                    })}
                                 </div>
                             </div>
                         )}
@@ -271,7 +300,10 @@ export function ProductDetail({ product }: ProductDetailProps) {
                                     </button>
                                 </div>
                                 <span className='text-gray-600'>
-                                    Disponible: {product.stock} {product.stock === 1 ? 'unidad' : 'unidades'}
+                                    Disponible: {product.stock}{' '}
+                                    {product.stock === 1
+                                        ? 'unidad'
+                                        : 'unidades'}
                                 </span>
                             </div>
                         </div>
@@ -406,14 +438,19 @@ export function ProductDetail({ product }: ProductDetailProps) {
                                                 {Object.entries(
                                                     product.specifications
                                                 ).map(([key, value]) => {
-                                                    const labelMap: Record<string, string> = {
+                                                    const labelMap: Record<
+                                                        string,
+                                                        string
+                                                    > = {
                                                         material: 'Material',
                                                         weight: 'Peso',
-                                                        dimensions: 'Dimensiones',
+                                                        dimensions:
+                                                            'Dimensiones',
                                                         care: 'Cuidado',
                                                         origin: 'Origen',
                                                         battery: 'Batería',
-                                                        connectivity: 'Conectividad',
+                                                        connectivity:
+                                                            'Conectividad',
                                                         movement: 'Movimiento',
                                                     }
                                                     return (
@@ -421,7 +458,10 @@ export function ProductDetail({ product }: ProductDetailProps) {
                                                             key={key}
                                                             className='flex justify-between'>
                                                             <span>
-                                                                {labelMap[key.toLowerCase()] || key}:
+                                                                {labelMap[
+                                                                    key.toLowerCase()
+                                                                ] || key}
+                                                                :
                                                             </span>
                                                             <span className='text-black font-medium'>
                                                                 {value}
@@ -442,7 +482,8 @@ export function ProductDetail({ product }: ProductDetailProps) {
                                             id='shipping-panel'
                                             aria-labelledby='shipping-tab'>
                                             <p className='mb-4'>
-                                                Envío gratis en pedidos superiores a $
+                                                Envío gratis en pedidos
+                                                superiores a $
                                                 {
                                                     product.shipping
                                                         .freeShippingThreshold
@@ -455,7 +496,8 @@ export function ProductDetail({ product }: ProductDetailProps) {
                                                 .
                                             </p>
                                             <p className='mb-4'>
-                                                Envío exprés disponible por un cargo adicional. Entrega en{' '}
+                                                Envío exprés disponible por un
+                                                cargo adicional. Entrega en{' '}
                                                 {
                                                     product.shipping
                                                         .expressDelivery

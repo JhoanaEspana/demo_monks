@@ -44,11 +44,6 @@ export function Nav() {
                 </ul>
             </div>
             <div className='flex items-center gap-4'>
-                <button
-                    className='p-2 hover:bg-gray-100 rounded-full transition-colors focus-visible-ring'
-                    aria-label='Buscar'>
-                    <Search className='w-5 h-5' aria-hidden='true' />
-                </button>
                 <Link
                     href='/cart'
                     className='p-2 hover:bg-gray-100 rounded-full transition-colors relative focus-visible-ring'
